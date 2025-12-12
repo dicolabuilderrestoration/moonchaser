@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moonchaser Limo and Car Service | Premium Transportation in West Orange, NJ</title>
+    <meta name="description" content="Premium limo and car service in West Orange, NJ for 19+ years. Airport transfers, weddings, proms, corporate travel & more. Call 908-221-0002">
+    <style>
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #0c2340;
+            --secondary: #c6a15c;
+            --accent: #d4af37;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --gray: #6c757d;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            font-size: 28px;
+            color: var(--accent);
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            text-align: right;
+        }
+        
+        .phone {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 5px;
+        }
+        
+        .address {
+            font-size: 0.9rem;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(12, 35, 64, 0.85), rgba(12, 35, 64, 0.9)), url('https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--primary);
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .cta-button:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--primary);
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--secondary);
+            margin: 15px auto;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: var(--light);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+        
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+        
+        /* About Section */
+        .about {
+            padding: 80px 0;
+            background-color: #f0f2f5;
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-text h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+        }
+        
+        .about-text p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Features Section */
+        .features {
+            padding: 80px 0;
+            background: linear-gradient(to right, var(--primary), #1a3a66);
+            color: white;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background: var(--light);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            position: relative;
+        }
+        
+        .testimonial-card:before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 5rem;
+            color: var(--secondary);
+            opacity: 0.2;
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        
+        .testimonial-content {
+            margin-top: 20px;
+            font-style: italic;
+            padding: 0 20px;
+        }
+        
+        .testimonial-author {
+            margin-top: 20px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            background: linear-gradient(rgba(12, 35, 64, 0.9), rgba(12, 35, 64, 0.9)), url('https://images.unsplash.com/photo-1583121274602-3e281b7a6800?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .cta-content h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .cta-content p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--accent);
+        }
+        
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .contact-icon {
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .contact-info {
+                text-align: center;
+            }
+            
+            .hero {
+                padding: 70px 0;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .cta-button {
+                padding: 12px 25px;
+                font-size: 1rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <div class="logo-icon">🚗</div>
+                <h1>Moonchaser Limo</h1>
+            </div>
+            <div class="contact-info">
+                <div class="phone">908-221-0002</div>
+                <div class="address">159 Walker Rd, West Orange, NJ 07052</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h2>Premium Transportation in West Orange, NJ</h2>
+            <p>For 19 years, Moonchaser Limo and Car Service has been your trusted transportation choice. Experience luxury, reliability, and comfort for all your travel needs.</p>
+            <a href="tel:9082210002" class="cta-button">Call Now to Book</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✈️</div>
+                    <h3>Airport Transportation</h3>
+                    <p>Reliable service to EWR, JFK, LaGuardia, and cruise ports. On-time pickups guaranteed.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👰</div>
+                    <h3>Wedding Limo</h3>
+                    <p>Makes your special day even more memorable with elegant, punctual service.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎓</div>
+                    <h3>Prom Limo Service</h3>
+                    <p>Arrive in style for your prom with our luxury fleet and professional chauffeurs.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>Corporate Travel</h3>
+                    <p>Executive transportation for business meetings, conferences, and corporate events.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎭</div>
+                    <h3>Broadway Shows</h3>
+                    <p>Stress-free transportation to NYC theaters and entertainment venues.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛒</div>
+                    <h3>Shopping Trips</h3>
+                    <p>Comfortable rides to malls and shopping districts in the tri-state area.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Why Choose Moonchaser Limo?</h2>
+                    <p>For the past 19 years, Moonchaser Limo and Car Service has been the premier transportation choice in West Orange, NJ and surrounding areas. We pride ourselves on delivering the finest limousine and car service with attention to every detail.</p>
+                    <p>Our professional, punctual, and courteous chauffeurs ensure your journey is comfortable, safe, and stylish. We operate 7 days a week to accommodate your schedule, whether you need airport transportation, wedding limos, corporate travel, or a night on the town.</p>
+                    <p>We offer a diverse fleet including sedans, SUVs, sprinter vans, and luxury stretch limousines to meet all your transportation needs. Experience the Moonchaser difference today!</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1542485977-4d25a1a8e6c1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Moonchaser Limo Fleet">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Our Commitment</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>Punctuality</h3>
+                    <p>We understand your time is valuable. Our chauffeurs are always on time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Safety First</h3>
+                    <p>Regularly maintained vehicles and professionally trained chauffeurs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Luxury Experience</h3>
+                    <p>Premium vehicles with modern amenities for a comfortable ride.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📞</div>
+                    <h3>24/7 Availability</h3>
+                    <p>We're always ready to serve you, day or night, 365 days a year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        Moonchaser provided exceptional service for our wedding. The limo was stunning, and our chauffeur was professional and courteous. Highly recommend!
+                    </div>
+                    <div class="testimonial-author">- Sarah & Michael, West Orange</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        I use Moonchaser weekly for my corporate travel to NYC. They're always punctual, and the vehicles are immaculate. The best car service in Essex County!
+                    </div>
+                    <div class="testimonial-author">- David R., Livingston</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        Got us to JFK on time with plenty of comfort and style. The chauffeur even helped with our luggage. Will definitely use them again for our next trip.
+                    </div>
+                    <div class="testimonial-author">- Jennifer T., Montclair</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container cta-content">
+            <h2>Ready to Experience the Moonchaser Difference?</h2>
+            <p>Don't wait! Give us a call today and let us make your trip perfect. We offer reliable, luxurious transportation for any occasion.</p>
+            <a href="tel:9082210002" class="cta-button">Call Now: 908-221-0002</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Moonchaser Limo</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>159 Walker Rd, West Orange, NJ 07052</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span>908-221-0002</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <span>info@moonchaserlimo.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Service Areas</h3>
+                    <ul>
+                        <li><a href="#">West Orange</a></li>
+                        <li><a href="#">Livingston</a></li>
+                        <li><a href="#">Montclair</a></li>
+                        <li><a href="#">Verona</a></li>
+                        <li><a href="#">Orange</a></li>
+                        <li><a href="#">South Orange</a></li>
+                        <li><a href="#">East Orange</a></li>
+                        <li><a href="#">Caldwell</a></li>
+                        <li><a href="#">Roseland</a></li>
+                        <li><a href="#">Bloomfield</a></li>
+                        <li><a href="#">Maplewood</a></li>
+                        <li><a href="#">Newark</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Popular Routes</h3>
+                    <ul>
+                        <li><a href="#">West Orange to Newark Airport</a></li>
+                        <li><a href="#">West Orange to JFK</a></li>
+                        <li><a href="#">West Orange to NYC</a></li>
+                        <li><a href="#">West Orange to Manhattan</a></li>
+                        <li><a href="#">West Orange to Brooklyn</a></li>
+                        <li><a href="#">Cruise Port Transportation</a></li>
+                        <li><a href="#">Limo to NYC from West Orange</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Vehicle Types</h3>
+                    <ul>
+                        <li><a href="#">SUV Car Service</a></li>
+                        <li><a href="#">Sedan Car Service</a></li>
+                        <li><a href="#">Sprinter Van Service</a></li>
+                        <li><a href="#">Luxury SUV Transport</a></li>
+                        <li><a href="#">Mercedes Car Service</a></li>
+                        <li><a href="#">Premium Black Car Service</a></li>
+                        <li><a href="#">Stretch Limousines</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Moonchaser Limo and Car Service. All rights reserved. | <a href="https://g.page/r/CdNxdJZUut-eEBM/review" style="color:var(--accent);">Leave a Review</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple animation for service cards on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const serviceCards = document.querySelectorAll('.service-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            serviceCards.forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(card);
+            });
+            
+            // Phone number click tracking
+            const phoneLink = document.querySelector('.cta-button');
+            if (phoneLink) {
+                phoneLink.addEventListener('click', function() {
+                    // In a real implementation, you might track this event
+                    console.log('Phone call initiated');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
